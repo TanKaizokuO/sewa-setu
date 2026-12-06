@@ -4,8 +4,8 @@ import "server-only";
 const NIM_URL = "https://integrate.api.nvidia.com/v1/chat/completions";
 
 export const CHAT_MODELS = [
-  "nvidia/nemotron-3-super-120b-a12b",
-  "openai/gpt-oss-20b",
+  "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "nvidia/nemotron-3.5-lightning-30b-a3b",
 ] as const;
 export const OCR_MODEL = "nvidia/nemotron-parse";
 
@@ -52,15 +52,14 @@ export async function chat(
   for (const model of CHAT_MODELS) {
     const t0 = Date.now();
     try {
-      const isNemotron = model.startsWith("nvidia/");
       const data = await nim(
         {
           model,
           messages,
-          max_tokens: isNemotron ? (opts.maxTokens ?? 800) : Math.max(opts.maxTokens ?? 800, 1500),
+          max_tokens: opts.maxTokens ?? 800,
           temperature: opts.temperature ?? 0.2,
-          // gpt-oss reasons before answering; low effort keeps the fallback within its timeout
-          ...(isNemotron ? { chat_template_kwargs: { enable_thinking: false } } : { reasoning_effort: "low" }),
+          // both models reason before answering; thinking off keeps them within the timeout
+          chat_template_kwargs: { enable_thinking: false },
         },
         opts.timeoutMs ?? 20000,
       );
