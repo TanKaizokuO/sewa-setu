@@ -13,6 +13,8 @@
 ![Postgres](https://img.shields.io/badge/Postgres_·_Neon-4169E1?logo=postgresql&logoColor=white)
 ![NVIDIA NIM](https://img.shields.io/badge/NVIDIA_NIM-76B900?logo=nvidia&logoColor=white)
 
+[![Live demo](https://img.shields.io/badge/Live_demo-sewa--setu--app.vercel.app-15323f?logo=vercel&logoColor=white)](https://sewa-setu-app.vercel.app)
+
 [The problem](#-the-problem) · [Features](#-what-sewa-setu-does) · [Screenshots](#-screenshots) · [Demo walkthrough](#-demo-walkthrough--4-min) · [Architecture](#%EF%B8%8F-architecture) · [Run locally](#-run-locally) · [Responsible AI](#%EF%B8%8F-responsible-ai)
 
 </div>
