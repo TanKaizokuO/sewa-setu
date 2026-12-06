@@ -25,7 +25,10 @@ An AI-first reimagining of Chhattisgarh's **Sewa Setu** portal. A citizen can fi
 > Built solo in 30 hours for the Sewa Setu hackathon (27–28 Sep 2026). All documents, people and data are **synthetic specimens**; DigiLocker, payments and department systems are mocked. **Not an official government website.**
 
 <p align="center">
-  <img src="docs/screenshots/document-evidence.png" alt="Officer view of an application: AI pre-verification summary, OCR bounding boxes on the Aadhaar and ration card, per-field match and mismatch checks, SLA-breach risk and audit trail" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/document-evidence-dark.png" />
+    <img src="docs/screenshots/document-evidence.png" alt="Officer view of an application: AI pre-verification summary, per-field match and mismatch checks with reasons, SLA-breach risk and audit trail" width="100%" />
+  </picture>
   <br />
   <sub><i>Every document is read and cross-checked by AI before it reaches the officer, with the evidence, a reason, and a one-click override.</i></sub>
 </p>
@@ -74,15 +77,15 @@ Getting an income or caste certificate today often means several trips to a Lok 
 
 <table>
   <tr>
-    <td width="50%"><img src="docs/screenshots/assistant.png" alt="Sewa Sahayak answering a Hindi request for an income certificate" /><p align="center"><b>Sewa Sahayak</b>: ask in Hindi, get the service, documents and fee</p></td>
-    <td width="50%"><img src="docs/screenshots/dashboard.png" alt="Citizen dashboard with applications, notifications and recommendations" /><p align="center"><b>Citizen dashboard</b>: applications, notifications, recommendations</p></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/assistant-dark.png" /><img src="docs/screenshots/assistant.png" alt="Sewa Sahayak answering a Hindi request for an income certificate" /></picture><p align="center"><b>Sewa Sahayak</b>: ask in Hindi, get the service, documents and fee</p></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/dashboard-dark.png" /><img src="docs/screenshots/dashboard.png" alt="Citizen dashboard with applications, notifications and recommendations" /></picture><p align="center"><b>Citizen dashboard</b>: applications, notifications, recommendations</p></td>
   </tr>
   <tr>
-    <td width="50%"><img src="docs/screenshots/track.png" alt="Application tracking page with progress bar, SLA guarantee and live timeline" /><p align="center"><b>Live tracking</b>: SLA countdown and an audit-backed timeline</p></td>
-    <td width="50%"><img src="docs/screenshots/officer-queue.png" alt="Patwari queue sorted by SLA-breach risk with AI pre-verification results" /><p align="center"><b>Officer queue</b>: sorted by breach risk, AI verdict per file</p></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/track-dark.png" /><img src="docs/screenshots/track.png" alt="Application tracking page with progress bar, SLA guarantee and live timeline" /></picture><p align="center"><b>Live tracking</b>: SLA countdown and an audit-backed timeline</p></td>
+    <td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/officer-queue-dark.png" /><img src="docs/screenshots/officer-queue.png" alt="Patwari queue sorted by SLA-breach risk with AI pre-verification results" /></picture><p align="center"><b>Officer queue</b>: sorted by breach risk, AI verdict per file</p></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="docs/screenshots/analytics.png" alt="District analytics with KPIs, AI briefing for the Collector, demand forecast and predicted SLA breaches" /><p align="center"><b>District analytics</b>: KPIs, AI briefing for the Collector, 14-day forecast, predicted breaches</p></td>
+    <td colspan="2"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/analytics-dark.png" /><img src="docs/screenshots/analytics.png" alt="District analytics with KPIs, AI briefing for the Collector, demand forecast and predicted SLA breaches" /></picture><p align="center"><b>District analytics</b>: KPIs, AI briefing for the Collector, 14-day forecast, predicted breaches</p></td>
   </tr>
 </table>
 
